@@ -1,0 +1,3 @@
+The aim of the game is to collect xp and bring it to your team's banner. Entering the block of the banner of your team's colour will add your current xp to your team's score. Any banner if the corresponding colour will work, and entering a banner of a given colour will give your points to that team, regardless of what team you are on (i.e. red team member entering blue banner will give points to blue team).
+
+Any source of xp is viable, but beware the pigmen.
