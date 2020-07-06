@@ -9,11 +9,13 @@ Number of teams:
 
 Stage 1:
 > /function xpr:setup/prep_2
+
 Stage 2:
 > /function xpr:setup/2_field
 
 Manual team selection:
 > /function xpr:setup/tokens_2
+
 Or
 > /give Steve blue_concrete
 > /give Alex red_concrete
