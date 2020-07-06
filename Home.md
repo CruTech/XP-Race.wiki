@@ -13,3 +13,7 @@ All unassigned players will be randomly assigned at the start of the game. Selec
 The last option is for game time. The default if for 60 minutes, so if that is the desired duration, you don't need to specify it. Other options given are 30, 45, 60, 90, 120 minutes. As the game runs, titles will be shown periodically to indicate remaining time.
 
 Finally click the "Ready" prompt to begin the game.
+
+
+As the game master, you will be spectating and moderating the game, and if needed, getting players out of trouble if they get stuck. 
+The game setup is designed to find the terrain height, so teams won't be stuck inside a mountain, but the x/z coordinates are fixed, so they can potentially end up in the middle of an ocean. If this happens you should look around the are to find the nearest useful landmass and direct them to it, and potentially provide them with a couple of boats.
