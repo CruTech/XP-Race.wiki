@@ -20,6 +20,7 @@ Manual Team Selection:
 
 Or
 > /give Steve blue_concrete
+
 > /give Alex red_concrete
 
 Game Time (30 minutes):
